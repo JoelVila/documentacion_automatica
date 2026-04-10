@@ -1,0 +1,11 @@
+{
+  "Calculadora": "Calculadora.yml",
+  "Calculadora.Program": "Calculadora.Program.yml",
+  "Calculadora.Program.Division(System.Int32,System.Int32)": "Calculadora.Program.yml",
+  "Calculadora.Program.Main": "Calculadora.Program.yml",
+  "Calculadora.Program.Multiplicacion(System.Int32,System.Int32)": "Calculadora.Program.yml",
+  "Calculadora.Program.Potencia(System.Int32,System.Int32)": "Calculadora.Program.yml",
+  "Calculadora.Program.RaizCuadrada(System.Int32)": "Calculadora.Program.yml",
+  "Calculadora.Program.Restar(System.Int32,System.Int32)": "Calculadora.Program.yml",
+  "Calculadora.Program.Sumar(System.Int32,System.Int32)": "Calculadora.Program.yml"
+}

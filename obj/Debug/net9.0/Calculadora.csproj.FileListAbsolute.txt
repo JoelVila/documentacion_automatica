@@ -1,0 +1,16 @@
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\bin\Debug\net9.0\Calculadora.exe
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\bin\Debug\net9.0\Calculadora.deps.json
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\bin\Debug\net9.0\Calculadora.runtimeconfig.json
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\bin\Debug\net9.0\Calculadora.dll
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\bin\Debug\net9.0\Calculadora.pdb
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\bin\Debug\net9.0\Calculadora.xml
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\obj\Debug\net9.0\Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\obj\Debug\net9.0\Calculadora.AssemblyInfoInputs.cache
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\obj\Debug\net9.0\Calculadora.AssemblyInfo.cs
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\obj\Debug\net9.0\Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\obj\Debug\net9.0\Calculadora.dll
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\obj\Debug\net9.0\refint\Calculadora.dll
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\obj\Debug\net9.0\Calculadora.xml
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\obj\Debug\net9.0\Calculadora.pdb
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\obj\Debug\net9.0\Calculadora.genruntimeconfig.cache
+C:\Users\joelvilnog\OneDrive - Centre d'Estudis Monlau\DAM2\documentacion_c#\Calculadora\obj\Debug\net9.0\ref\Calculadora.dll

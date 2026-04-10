@@ -1,0 +1,75 @@
+{
+  "source_base_path": "C:/Users/joelvilnog/OneDrive - Centre d'Estudis Monlau/DAM2/documentacion_c#/Calculadora",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Calculadora.Program.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Calculadora.Program.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Calculadora.Program",
+      "Summary": "<p sourcefile=\"api/Calculadora.Program.yml\" sourcestartlinenumber=\"1\">Proporciona métodos para realizar operaciones matemáticas básicas en una calculadora de consola.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Calculadora.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Calculadora.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Calculadora",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

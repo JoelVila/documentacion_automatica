@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Calculadora</name>
+    </assembly>
+    <members>
+        <member name="T:Calculadora.Program">
+            <summary>
+            Proporciona métodos para realizar operaciones matemáticas básicas en una calculadora de consola.
+            </summary>
+        </member>
+        <member name="M:Calculadora.Program.Main">
+            <summary>
+            Punto de entrada principal para el programa de la calculadora.
+            </summary>
+        </member>
+        <member name="M:Calculadora.Program.Sumar(System.Int32,System.Int32)">
+            <summary>
+            Calcula la suma de dos números enteros.
+            </summary>
+            <param name="numero1">El primer número a sumar.</param>
+            <param name="numero2">El segundo número a sumar.</param>
+            <returns>La suma de numero1 y numero2.</returns>
+        </member>
+        <member name="M:Calculadora.Program.Restar(System.Int32,System.Int32)">
+            <summary>
+            Calcula la resta de dos números enteros.
+            </summary>
+            <param name="numero1">El número del que se resta (minuendo).</param>
+            <param name="numero2">El número que se resta (sustraendo).</param>
+            <returns>La diferencia entre numero1 y numero2.</returns>
+        </member>
+        <member name="M:Calculadora.Program.Multiplicacion(System.Int32,System.Int32)">
+            <summary>
+            Calcula el producto de dos números enteros.
+            </summary>
+            <param name="numero1">El primer factor.</param>
+            <param name="numero2">El segundo factor.</param>
+            <returns>El resultado de la multiplicación.</returns>
+        </member>
+        <member name="M:Calculadora.Program.Division(System.Int32,System.Int32)">
+            <summary>
+            Calcula el cociente de dos números enteros.
+            </summary>
+            <param name="numero1">El dividendo.</param>
+            <param name="numero2">El divisor.</param>
+            <returns>El resultado de la división como un double. Retorna double.NaN si el divisor es cero.</returns>
+            <remarks>
+            Este método muestra un mensaje en consola si se intenta dividir por cero.
+            </remarks>
+        </member>
+        <member name="M:Calculadora.Program.Potencia(System.Int32,System.Int32)">
+            <summary>
+            Calcula el resultado de elevar un número a la potencia de otro.
+            </summary>
+            <param name="numero1">La base.</param>
+            <param name="numero2">El exponente.</param>
+            <returns>El resultado de elevar numero1 a numero2.</returns>
+        </member>
+        <member name="M:Calculadora.Program.RaizCuadrada(System.Int32)">
+            <summary>
+            Calcula la raíz cuadrada de un número.
+            </summary>
+            <param name="numero1">El número para calcular su raíz cuadrada.</param>
+            <returns>La raíz cuadrada del número. Retorna double.NaN si el número es negativo.</returns>
+        </member>
+    </members>
+</doc>
